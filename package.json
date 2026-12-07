@@ -1,0 +1,24 @@
+{
+	"name": "disc-dont-lie",
+	"version": "1.0.0",
+	"description": "A not-so-serious look at stats from the Ultimate Frisbee Association",
+	"main": "index.js",
+	"scripts": {
+		"dev:web": "pnpm --filter web dev",
+		"dev:api": "pnpm --filter api start:dev",
+		"build:shared": "pnpm --filter @ddl/shared build",
+		"test:shared": "pnpm --filter @ddl/shared test"
+	},
+	"keywords": [],
+	"author": "Jonathan Shine",
+	"license": "ISC",
+	"devEngines": {
+		"packageManager": {
+			"name": "pnpm",
+			"version": "12.26.0",
+			"onFail": "download"
+		}
+	},
+	"packageManager": "pnpm@12.26.0",
+	"type": "module"
+}
